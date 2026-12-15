@@ -13,7 +13,6 @@
 
 ![Ubicación](https://img.shields.io/badge/Concepción-Chile-1F4E79?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Universidad](https://img.shields.io/badge/Universidad%20del%20Bío--Bío-5to%20año-1F4E79?style=for-the-badge&logo=academia&logoColor=white)
-![Disponible](https://img.shields.io/badge/Buscando-pr%C3%A1ctica%20%2F%20nivel%20inicial-2EA44F?style=for-the-badge)
 
 </div>
 
