@@ -22,7 +22,7 @@
 
 - 🎓 Estudio **Ingeniería Civil en Informática** en la Universidad del Bío-Bío (quinto año).
 - 🌐 Desarrollo aplicaciones web **full-stack** con React, Node.js, PostgreSQL y MongoDB.
-- 🛜 Tengo bases sólidas en **redes**: configuración de equipos Cisco (IOS) en Packet Tracer y análisis de paquetes con Wireshark.
+- 📡 Tengo bases sólidas en **redes**: configuración de equipos en Packet Tracer y análisis de paquetes con Wireshark.
 - 🔧 Desde 2022 diagnostico y reparo computadores y teléfonos.
 - 🤝 Me gusta el trabajo en equipo y aprender rápido tecnologías nuevas.
 - 🌱 Busco un puesto de nivel inicial para ganar experiencia en desarrollo de software y mantenimiento de sistemas.
